@@ -38,19 +38,16 @@ linux-network-security-monitor/
 ## Screenshots
 
 ### 1. TCP Connection Monitoring
-screenshots/tcp-monitor.png
-
+![TCP Monitor](screenshots/tcp-monitor.png)
 
 ### 2. SSH Brute-Force Detection
-screenshots/ssh-detection.png
-
+![SSH Detection](screenshots/ssh-detection.png)
 
 ### 3. Firewall Monitoring
-screenshots/firewall-monitor.png
-
+![Firewall Monitor](screenshots/firewall-monitor.png)
 
 ### 4. Security Event Report
-screenshots/security-report.png
+![Security Report](screenshots/security-report.png)
 
 
 
